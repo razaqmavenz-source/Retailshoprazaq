@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Products</title>
+
+<link rel="stylesheet"
+href="../assets/css/style.css">
+
+</head>
+<body>
+
+<div class="app-container">
+
+    <div class="header">
+        <h1>Products</h1>
+    </div>
+
+    <div class="card">
+
+        <h2>Add Product</h2>
+
+        <input
+        id="name"
+        placeholder="Product Name">
+
+        <input
+        id="category"
+        placeholder="Category">
+
+        <input
+        id="unit"
+        placeholder="Unit (kg, pcs, litre)">
+
+        <input
+        id="stock"
+        type="number"
+        placeholder="Stock Quantity">
+
+        <input
+        id="buyingPrice"
+        type="number"
+        placeholder="Buying Price">
+
+        <input
+        id="sellingPrice"
+        type="number"
+        placeholder="Default Selling Price">
+
+        <select id="pricingType">
+
+            <option value="fixed">
+                Fixed Price
+            </option>
+
+            <option value="flexible">
+                Flexible Price
+            </option>
+
+        </select>
+
+        <button onclick="addProduct()">
+            Save Product
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Product List</h2>
+
+        <div id="productList"></div>
+
+    </div>
+
+</div>
+
+<div class="bottom-nav">
+
+    <a href="../dashboard.html">Home</a>
+
+    <a href="products.html">Products</a>
+
+    <a href="sales.html">Sales</a>
+
+    <a href="reports.html">Reports</a>
+
+</div>
+
+<script src="../assets/js/db.js"></script>
+<script src="../assets/js/products.js"></script>
+
+</body>
+</html>

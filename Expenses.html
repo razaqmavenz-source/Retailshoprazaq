@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Expenses</title>
+
+<link rel="stylesheet"
+href="../assets/css/style.css">
+
+</head>
+<body>
+
+<div class="app-container">
+
+    <div class="header">
+        <h1>Expenses</h1>
+    </div>
+
+    <div class="card">
+
+        <h2>Add Expense</h2>
+
+        <input
+        type="number"
+        id="amount"
+        placeholder="Amount">
+
+        <input
+        type="text"
+        id="category"
+        placeholder="Category">
+
+        <input
+        type="text"
+        id="description"
+        placeholder="Description">
+
+        <button onclick="addExpense()">
+            Save Expense
+        </button>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Expense History</h2>
+
+        <div id="expenseList"></div>
+
+    </div>
+
+</div>
+
+<div class="bottom-nav">
+
+    <a href="../dashboard.html">Home</a>
+
+    <a href="products.html">Products</a>
+
+    <a href="sales.html">Sales</a>
+
+    <a href="expenses.html">Expenses</a>
+
+</div>
+
+<script src="../assets/js/db.js"></script>
+<script src="../assets/js/expenses.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html><html>
+<head><meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0"><title>Dashboard</title><link rel="stylesheet"
+href="assets/css/style.css"></head>
+<body><div class="app-container"><div class="header">
+
+    <div>
+        <h1>Dashboard</h1>
+        <p id="todayDate"></p>
+    </div>
+
+</div>
+
+<div class="grid">
+
+    <div class="stat-card">
+        <h3>Today's Sales</h3>
+        <p id="totalSales">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Today's Profit</h3>
+        <p id="totalProfit">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Today's Expenses</h3>
+        <p id="totalExpenses">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Products</h3>
+        <p id="totalProducts">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Stock Value</h3>
+        <p id="stockValue">0</p>
+    </div>
+
+</div>
+
+<br>
+
+<div class="card">
+
+    <h2>Net Profit</h2>
+
+    <h1 id="netProfit">
+        UGX 0
+    </h1>
+
+</div>
+
+<div class="card">
+
+    <h2>Quick Actions</h2>
+
+    <button
+    onclick="location.href='pages/products.html'">
+        Add Product
+    </button>
+
+    <button
+    onclick="location.href='pages/sales.html'">
+        Record Sale
+    </button>
+
+    <button
+    onclick="location.href='pages/expenses.html'">
+        Add Expense
+    </button>
+
+    <button
+    onclick="location.href='pages/reports.html'">
+        Reports
+    </button>
+
+</div>
+
+<div class="card">
+
+    <h2>Low Stock Alerts</h2>
+
+    <div id="lowStock">
+    </div>
+
+</div>
+
+<div class="card">
+
+    <h2>Top Selling Products</h2>
+
+    <div id="topProducts">
+    </div>
+
+</div>
+
+<div class="card">
+
+    <h2>Recent Sales</h2>
+
+    <div id="recentSales">
+    </div>
+
+</div>
+
+<button onclick="logout()">
+    Logout
+</button>
+
+</div><div class="bottom-nav"><a href="dashboard.html">
+    Home
+</a>
+
+<a href="pages/products.html">
+    Products
+</a>
+
+<a href="pages/sales.html">
+    Sales
+</a>
+
+<a href="pages/reports.html">
+    Reports
+</a>
+
+</div><script src="assets/js/db.js"></script><script src="assets/js/auth.js"></script><script src="assets/js/dashboard.js"></script></body>
+</html>

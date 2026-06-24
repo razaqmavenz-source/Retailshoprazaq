@@ -1,0 +1,66 @@
+<!DOCTYPE html><html>
+<head><meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0"><title>Sales</title><link rel="stylesheet"
+href="../assets/css/style.css"></head>
+<body><div class="app-container"><div class="header">
+    <h1>Sales</h1>
+</div>
+
+<div class="card">
+
+    <h2>Record Sale</h2>
+
+    <select id="productSelect"></select>
+
+    <input
+    type="number"
+    step="0.01"
+    id="quantity"
+    placeholder="Quantity">
+
+    <input
+    type="number"
+    id="sellingPrice"
+    placeholder="Selling Price">
+
+    <button onclick="makeSale()">
+        Save Sale
+    </button>
+
+</div>
+
+<div class="card">
+
+    <h2>Today's Sales Summary</h2>
+
+    <p>
+        Total Sales:
+        <b id="todaySales">UGX 0</b>
+    </p>
+
+    <p>
+        Total Profit:
+        <b id="todayProfit">UGX 0</b>
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Recent Sales</h2>
+
+    <div id="salesList"></div>
+
+</div>
+
+</div><div class="bottom-nav"><a href="../dashboard.html">Home</a>
+
+<a href="products.html">Products</a>
+
+<a href="sales.html">Sales</a>
+
+<a href="reports.html">Reports</a>
+
+</div><script src="../assets/js/db.js"></script><script src="../assets/js/sales.js"></script></body>
+</html>
